@@ -1,0 +1,11 @@
+,0
+IsHTTPS,0.378
+NoOfOtherSpecialCharsInURL,0.1352
+DegitRatioInURL,0.0804
+LetterRatioInURL,0.0795
+NoOfDegitsInURL,0.0684
+URLLength,0.0616
+SpacialCharRatioInURL,0.0599
+NoOfLettersInURL,0.0471
+NoOfSubDomain,0.0359
+CharContinuationRate,0.0248
